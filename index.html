@@ -1,0 +1,506 @@
+
+
+
+<!doctype html>
+<html ⚡ lang="en">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://cdn.ampproject.org/v0.js"></script>
+  <title>BIGPOT88 : Pasar Central Terbesar Dengan Provider Resmi</title>
+  <link rel="canonical" href="https://gateslist.co.uk/">
+  <link rel="icon" type="image/png" href="https://bp88.b-cdn.net/icon20260617.png" />
+  <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0A0716">
+  <meta name="description" content="BIGPOT88 hadir sebagai pasar central terbesar yang didukung penuh oleh provider resmi terpercaya. Nikmati pengalaman bermain yang aman, adil, dan transparan.">
+  <meta property="og:title" content="BIGPOT88 : Pasar Central Terbesar Dengan Provider Resmi">
+  <meta property="og:description" content="BIGPOT88 hadir sebagai pasar central terbesar yang didukung penuh oleh provider resmi terpercaya. Nikmati pengalaman bermain yang aman, adil, dan transparan.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://bp88.b-cdn.net/images20260617a.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@1,400;1,500;1,600&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+  <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
+  <style amp-custom>
+    :root {
+      --bg: #0A0716;
+      --bg-2: #161030;
+      --light: #F4F1FF;
+      --volt: #faf88b;
+      --volt-bright: #fcfdb5;
+      --volt-deep: #a1a83f;
+      --volt-pale: #EDE9FE;
+      --gold: #D4A858;
+      --gold-bright: #F5D17C;
+      --gold-deep: #8B6C2E;
+      --gold-pale: #FCE9B8;
+      --text: #EFEAF8;
+      --text-muted: #bcc29f;
+      --text-dim: #767858;
+      --serif: 'Cinzel', 'Times New Roman', serif;
+      --italic: 'Cormorant Garamond', 'Times New Roman', serif;
+      --ui: 'Inter', system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+
+    body {
+      font-family: var(--serif);
+      color: var(--text);
+      background: var(--bg);
+      overflow: hidden;
+      line-height: 1.4;
+      -webkit-font-smoothing: antialiased;
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+    }
+
+    /* ---- backdrop layers ---- */
+    .sky {
+      position: fixed; inset: 0; z-index: 0;
+      background: radial-gradient(120% 80% at 50% 0%, var(--bg-2), var(--bg) 60%, #0f1003 100%);
+    }
+    .clouds { position: fixed; inset: 0; z-index: 1; background-repeat: repeat; }
+    .clouds-a {
+      background-image:
+        radial-gradient(220px 110px at 120px 80px, rgba(250, 230, 139, 0.1), transparent 70%),
+        radial-gradient(280px 130px at 460px 200px, rgba(48, 46, 16, 0.55), transparent 70%),
+        radial-gradient(180px 90px at 320px 40px, rgba(250, 248, 139, 0.06), transparent 70%);
+      background-size: 420px 420px;
+      opacity: .9;
+    }
+    .clouds-b {
+      background-image:
+        radial-gradient(260px 120px at 200px 160px, rgba(168, 149, 63, 0.14), transparent 70%),
+        radial-gradient(200px 100px at 560px 60px, rgba(43, 48, 16, 0.6), transparent 70%);
+      background-size: 520px 520px;
+      opacity: .7;
+    }
+
+    /* ---- lightning (all transient: invisible at rest) ---- */
+    .flicker { position: fixed; inset: 0; pointer-events: none; opacity: 0; }
+    .flicker-l { z-index: 2; background: radial-gradient(50% 40% at 22% 18%, rgba(255, 255, 241, 0.5), transparent 70%); }
+    .flicker-r { z-index: 2; background: radial-gradient(45% 38% at 78% 12%, rgba(248, 253, 181, 0.45), transparent 70%); }
+    .flicker-main { z-index: 2; background: radial-gradient(60% 45% at 50% 10%, rgba(254, 255, 241, 0.35), transparent 70%); }
+
+    .bolt { position: fixed; left: 50%; top: 0; z-index: 5; width: 0; height: 0; opacity: 0; }
+    .seg {
+      position: absolute;
+      width: 4px; height: 14vh;
+      transform-origin: top center;
+      background: var(--light);
+      box-shadow: 0 0 18px rgba(253, 248, 181, 0.95), 0 0 44px rgba(250, 230, 139, 0.6);
+    }
+    /* chained zigzag: each segment starts where the previous one ends
+       (horizontal drift = height * sin(angle), in vh) */
+    .seg-1 { top: 0;       left: 0;       transform: rotate(14deg); }
+    .seg-2 { top: 13.3vh;  left: -3.4vh;  transform: rotate(-16deg); }
+    .seg-3 { top: 26.4vh;  left: 0.5vh;   transform: rotate(12deg); }
+    .seg-4 { top: 39.8vh;  left: -2.4vh;  transform: rotate(-15deg); }
+    .seg-5 { top: 53vh;    left: 1.2vh;   transform: rotate(8deg); height: 13vh; }
+    .seg-b1 { top: 13.3vh; left: -3.4vh;  transform: rotate(52deg);  height: 9vh; opacity: .75; width: 3px; }
+    .seg-b2 { top: 39.8vh; left: -2.4vh;  transform: rotate(-56deg); height: 8vh; opacity: .7; width: 3px; }
+
+    .crack {
+      position: fixed; left: 50%; top: 19vh; z-index: 4;
+      width: 3px; height: 62vh;
+      transform: translateX(-50%);
+      transform-origin: 50% 0;
+      background: linear-gradient(to bottom, transparent, var(--volt-bright) 20%, var(--volt) 70%, transparent);
+      box-shadow: 0 0 24px rgba(250, 243, 139, 0.8), 0 0 60px rgba(248, 250, 139, 0.4);
+      opacity: 0;
+    }
+
+    .flash {
+      position: fixed; inset: 0; z-index: 30; pointer-events: none;
+      background: radial-gradient(70% 60% at 50% 30%,
+        #FFFFFF, rgba(254, 255, 241, 0.95) 40%, rgba(243, 250, 139, 0.5) 70%, transparent);
+      opacity: 0;
+    }
+
+    .card-aura {
+      position: fixed; left: 50%; top: 50%; z-index: 3;
+      width: min(86vw, 560px); height: min(86vw, 560px);
+      transform: translate(-50%, -52%);
+      border-radius: 50%;
+      background: radial-gradient(closest-side, rgba(248, 250, 139, 0.2), rgba(243, 250, 139, 0.07) 55%, transparent);
+    }
+
+    .rain { position: fixed; inset: 0; z-index: 6; pointer-events: none; }
+    .drop {
+      position: absolute; top: -8vh;
+      width: 1px; height: 16px;
+      background: linear-gradient(to bottom, rgb(255, 255, 255), rgba(253, 242, 181, 0.55));
+      opacity: 0;
+    }
+    .d-1 { left: 10%; } .d-2 { left: 22%; height: 12px; } .d-3 { left: 34%; }
+    .d-4 { left: 47%; height: 20px; } .d-5 { left: 58%; } .d-6 { left: 70%; height: 13px; }
+    .d-7 { left: 82%; } .d-8 { left: 93%; height: 18px; }
+
+    /* ---- content column ---- */
+    .stage {
+      position: relative; z-index: 10;
+      min-height: 100vh; min-height: 100svh;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      text-align: center;
+      gap: 8px;
+      padding: calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));
+    }
+    .banner {
+      font: 700 11px/1 var(--ui);
+      letter-spacing: .38em; text-transform: uppercase;
+      color: var(--volt-bright);
+      text-shadow: 0 0 18px rgba(250, 243, 139, 0.6);
+      margin-bottom: 8px;
+    }
+    .card-zone {
+      position: relative;
+      display: flex; align-items: center; justify-content: center;
+      margin: 12px 0 16px;
+    }
+    .halo-wrap {
+      position: absolute; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+      pointer-events: none;
+    }
+    .halo { position: absolute; border-radius: 50%; }
+    .halo-1 {
+      width: 115%; aspect-ratio: 1;
+      border: 1px dashed rgba(248, 253, 181, 0.55);
+      box-shadow: 0 0 30px rgba(243, 250, 139, 0.25) inset, 0 0 24px rgba(250, 248, 139, 0.2);
+    }
+    .halo-2 { width: 140%; aspect-ratio: 1; border: 1px dashed rgba(245,209,124,.30); }
+    .halo-3 { width: 170%; aspect-ratio: 1; border: 1px dashed rgba(250, 248, 139, 0.25); }
+    .card {
+      position: relative; z-index: 1;
+      width: min(62vw, 34svh);
+      border-radius: 14px;
+      padding: 6px;
+      perspective: 1200px;
+      background: linear-gradient(160deg,
+        var(--gold-bright), var(--gold-deep) 40%, var(--gold-bright) 75%, var(--gold-deep));
+      box-shadow: 0 0 44px rgba(167,139,250,.30), 0 18px 60px rgba(0,0,0,.65);
+    }
+    /* 3D flip: sigil back during entrance, then flips to The Tower art.
+       Resting transform = flipped (front visible). */
+    .flip {
+      position: relative;
+      aspect-ratio: 5 / 7;
+      transform-style: preserve-3d;
+      transform: rotateY(180deg);
+    }
+    .face {
+      position: absolute; inset: 0;
+      border-radius: 9px;
+      overflow: hidden;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .face-front {
+      transform: rotateY(180deg);
+      background: #26220b;
+    }
+    .face-front amp-img { position: absolute; inset: 0; }
+    .face-front img { object-fit: cover; }
+    .art {
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 10px;
+      background:
+        radial-gradient(80% 55% at 50% 38%, rgba(239, 250, 139, 0.18), transparent 70%),
+        radial-gradient(120% 80% at 50% 110%, rgba(245,209,124,.12), transparent 60%),
+        linear-gradient(to bottom, #2e2d0e, #161607 70%, #101003);
+    }
+    .art-ring {
+      position: absolute; top: 50%; left: 50%;
+      width: 72%; aspect-ratio: 1;
+      transform: translate(-50%, -54%);
+      border-radius: 50%;
+      border: 1px dashed rgba(239, 250, 139, 0.45);
+      box-shadow: 0 0 36px rgba(248, 250, 139, 0.25) inset, 0 0 24px rgba(245,209,124,.15);
+    }
+    .sigil {
+      position: relative;
+      font: 900 clamp(56px, 17vw, 92px)/1 var(--serif);
+      letter-spacing: .02em;
+      color: var(--gold-pale);
+      text-shadow:
+        0 0 18px rgba(245,209,124,.5),
+        0 0 46px rgba(248, 250, 139, 0.5);
+    }
+    .art-star { position: absolute; color: var(--volt-pale); }
+    .art-star-1 { top: 14%; left: 20%; font-size: 14px; opacity: .8; }
+    .art-star-2 { bottom: 16%; right: 18%; font-size: 11px; opacity: .6; }
+    .art-caption {
+      position: relative;
+      font: italic 500 12px/1 var(--italic);
+      letter-spacing: .3em;
+      color: var(--text-muted);
+    }
+    .shine {
+      position: absolute; inset: 6px; z-index: 2;
+      border-radius: 9px; pointer-events: none;
+      background: linear-gradient(115deg,
+        transparent 35%, rgba(244,241,255,.32) 50%, transparent 65%);
+      background-size: 300% 100%;
+      background-position: 140% 0;
+      background-repeat: no-repeat;
+    }
+    .name {
+      font: 900 clamp(28px, 9vw, 44px)/1.05 var(--serif);
+      letter-spacing: .04em;
+      color: var(--text);
+      text-shadow: 0 0 28px rgba(243, 250, 139, 0.55);
+    }
+    .epithet {
+      font: italic 500 clamp(15px, 4.5vw, 19px)/1 var(--italic);
+      color: var(--volt-pale);
+      letter-spacing: .12em;
+    }
+    .badge {
+      font: 700 10px/1 var(--ui);
+      letter-spacing: .3em; text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 4px;
+    }
+    .links { display: flex; gap: 24px; margin-top: 24px; }
+    .links a {
+      font: 600 11px/1 var(--ui);
+      letter-spacing: .3em; text-transform: uppercase;
+      color: var(--gold-bright); text-decoration: none;
+      padding: 11px 20px 11px 24px;
+      border: 1px solid rgb(255, 255, 255);
+      border-radius: 999px;
+      background: #D4AF37;
+    }
+    .motto {
+      font: italic 500 13px/1 var(--italic);
+      letter-spacing: .22em;
+      color: var(--text-dim);
+      margin-top: 12px;
+      background: #ffffff
+    }
+    @media (min-width: 768px) {
+      .banner { font-size: 13px; }
+      .card { width: min(38vw, 38svh); }
+      .card-aura { width: min(48vw, 640px); height: min(48vw, 640px); }
+    }
+
+    /* ---- choreography timeline ----
+       0–1s     storm sky + clouds fade in
+       1–2.8s   build-up: distant flickers left then right
+       2.5–3s   THE STRIKE: bolt crackles + full flash
+       2.95–4.65s residual violet crack glows then dies
+       3.2–4.4s card descends through the crack, aura blooms, arcs bloom 1→2→3
+       4.45–5.35s 3D flip reveals the front art
+       3.5s+    rain loops begin
+       5.3–6.75s UI rises, staggered
+       6.5s+    ambient: distant flicker loop, arc spin, aura pulse, shine sweep */
+
+    @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes drift { from { background-position: 0 0; } to { background-position: -700px 420px; } }
+    .clouds-a {
+      animation: fade-in 1.2s ease-out 0s both,
+                 drift 280s linear 0s infinite;
+    }
+    .clouds-b {
+      animation: fade-in 1.4s ease-out .2s both,
+                 drift 360s linear 0s infinite reverse;
+    }
+
+    @keyframes spark {
+      0% { opacity: 0; }
+      8% { opacity: 1; }
+      14% { opacity: .1; }
+      22% { opacity: .7; }
+      30% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .flicker-l { animation: spark 1.4s linear 1s both; }
+    .flicker-r { animation: spark 1.2s linear 1.6s both; }
+
+    @keyframes bolt-crackle {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      35% { opacity: .2; }
+      50% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    .bolt { animation: bolt-crackle .5s linear 2.5s both; }
+
+    @keyframes flash-burst { 0% { opacity: 0; } 30% { opacity: 1; } 100% { opacity: 0; } }
+    .flash { animation: flash-burst .85s ease-out 2.55s both; }
+
+    @keyframes crack-glow {
+      0% { opacity: 0; transform: translateX(-50%) scaleY(.2); }
+      12% { opacity: 1; transform: translateX(-50%) scaleY(1); }
+      55% { opacity: .9; }
+      100% { opacity: 0; transform: translateX(-50%) scaleY(1); }
+    }
+    .crack { animation: crack-glow 1.7s ease-out 2.95s both; }
+
+    @keyframes card-descend {
+      from { opacity: 0; transform: translateY(-14vh) scale(1.07); }
+      60% { opacity: 1; }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .card { animation: card-descend 1.2s cubic-bezier(.16,1,.3,1) 3.2s both; }
+
+    @keyframes card-flip {
+      from { transform: rotateY(0deg); }
+      to { transform: rotateY(180deg); }
+    }
+    .flip { animation: card-flip .9s cubic-bezier(.5,.05,.25,1) 4.45s both; }
+
+    @keyframes aura-bloom { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes aura-pulse { from { opacity: 1; } to { opacity: .6; } }
+    .card-aura {
+      animation: aura-bloom 1.2s ease-out 3.2s both,
+                 aura-pulse 7s ease-in-out 5s infinite alternate;
+    }
+
+    @keyframes halo-bloom {
+      from { opacity: 0; transform: scale(.55); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes arc-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .halo-1 {
+      animation: halo-bloom .9s cubic-bezier(.2,.9,.25,1) 3.4s both,
+                 arc-spin 40s linear 4.5s infinite;
+    }
+    .halo-2 {
+      animation: halo-bloom .9s cubic-bezier(.2,.9,.25,1) 3.6s both,
+                 arc-spin 55s linear 4.7s infinite reverse;
+    }
+    .halo-3 {
+      animation: halo-bloom .9s cubic-bezier(.2,.9,.25,1) 3.8s both,
+                 arc-spin 70s linear 4.9s infinite;
+    }
+
+    @keyframes drop-fall {
+      0% { opacity: 0; transform: translateY(0) translateX(0); }
+      10% { opacity: .3; }
+      85% { opacity: .25; }
+      100% { opacity: 0; transform: translateY(116vh) translateX(-2vw); }
+    }
+    .d-1 { animation: drop-fall 2.8s linear 3.5s infinite; }
+    .d-2 { animation: drop-fall 3.4s linear 4.2s infinite; }
+    .d-3 { animation: drop-fall 2.5s linear 5.0s infinite; }
+    .d-4 { animation: drop-fall 2.4s linear 3.8s infinite; }
+    .d-5 { animation: drop-fall 3.1s linear 4.6s infinite; }
+    .d-6 { animation: drop-fall 3.8s linear 5.4s infinite; }
+    .d-7 { animation: drop-fall 2.7s linear 4.0s infinite; }
+    .d-8 { animation: drop-fall 3.3s linear 6.0s infinite; }
+
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .banner  { animation: rise .7s ease-out 5.3s both; }
+    .name    { animation: rise .7s ease-out 5.45s both; }
+    .epithet { animation: rise .7s ease-out 5.6s both; }
+    .badge   { animation: rise .7s ease-out 5.75s both; }
+    .links   { animation: rise .7s ease-out 5.9s both; }
+    .motto   { animation: rise .7s ease-out 6.05s both; }
+
+    /* ---- ambient after-sequence loop ---- */
+    @keyframes distant-storm {
+      0% { opacity: 0; }
+      3% { opacity: .8; }
+      5% { opacity: .1; }
+      8% { opacity: .5; }
+      11% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .flicker-main { animation: distant-storm 9s linear 6.5s infinite; }
+
+    @keyframes shine-sweep {
+      0% { background-position: 140% 0; }
+      18% { background-position: -40% 0; }
+      100% { background-position: -40% 0; }
+    }
+    .shine { animation: shine-sweep 7s ease-in-out 6.6s infinite; }
+
+    /* ---- accessibility: skip straight to final state ---- */
+    @media (prefers-reduced-motion: reduce) {
+      .clouds-a, .clouds-b, .flicker-l, .flicker-r, .flicker-main,
+      .bolt, .flash, .crack, .card-aura, .drop,
+      .halo-1, .halo-2, .halo-3, .card, .flip, .shine,
+      .banner, .name, .epithet, .badge, .links, .motto { animation: none; }
+      .bolt, .flash, .crack, .flicker-l, .flicker-r, .flicker-main, .drop { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sky"></div>
+  <div class="clouds clouds-a"></div>
+  <div class="clouds clouds-b"></div>
+  <div class="flicker flicker-l"></div>
+  <div class="flicker flicker-r"></div>
+  <div class="flicker flicker-main"></div>
+  <div class="card-aura"></div>
+  <div class="crack"></div>
+  <div class="bolt">
+    <span class="seg seg-1"></span>
+    <span class="seg seg-2"></span>
+    <span class="seg seg-3"></span>
+    <span class="seg seg-4"></span>
+    <span class="seg seg-5"></span>
+    <span class="seg seg-b1"></span>
+    <span class="seg seg-b2"></span>
+  </div>
+  <div class="rain">
+    <span class="drop d-1"></span>
+    <span class="drop d-2"></span>
+    <span class="drop d-3"></span>
+    <span class="drop d-4"></span>
+    <span class="drop d-5"></span>
+    <span class="drop d-6"></span>
+    <span class="drop d-7"></span>
+    <span class="drop d-8"></span>
+  </div>
+  <main class="stage">
+    <p class="banner"><a href="https://banjirkoin.xyz/login/"><img src="https://bp88.b-cdn.net/logo20260617.png" border="0" width="335" height="84" style="display: block; margin-left: auto; margin-right: auto;"></a></p>
+    <div class="card-zone">
+      <div class="halo-wrap">
+        <span class="halo halo-1"></span>
+        <span class="halo halo-2"></span>
+        <span class="halo halo-3"></span>
+      </div>
+      <div class="card">
+        <div class="flip">
+          <div class="face face-back art">
+            <span class="art-ring"></span>
+            <span class="sigil"><img src="https://bp88.b-cdn.net/icon20260617.png" border="0" width="132" height="108" style="display: block; margin-left: auto; margin-right: auto;"></p></span>
+            <span class="art-star art-star-1">✦</span>
+            <span class="art-star art-star-2">✧</span>
+            <span class="art-caption"><p><img src="https://bp88.b-cdn.net/logo20260617.png" border="0" width="198" height="58"></p></span>
+          </div>
+          <div class="face face-front">
+            <a href="https://banjirkoin.xyz/login/" target="_blank">
+                <amp-img
+                    src="https://bp88.b-cdn.net/images20260617a.png"
+                    width="500"
+                    height="500"
+                    layout="responsive"
+                    alt="BIGPOT88">
+                </amp-img>
+            </a>
+          </div>
+        </div>
+        <span class="shine"></span> 
+      </div>
+    </div>
+    <h1 class="name">LINK BIGPOT88 TERUPDATE 2026</h1>
+    <p class="epithet"><a href="https://banjirkoin.xyz/login/"><img src="https://bp88.b-cdn.net/angkamuter-muter-mania.gif" border="0" width="382" height="64" style="display: block; margin-left: auto; margin-right: auto;"></a></p>
+    <p class="badge">Min Dp : 25.000 , Min WD : 25.000</p>
+    <nav class="links">
+      <p><span style="color: #000000;"><a href="https://banjirkoin.xyz/login/" style="color: #000000;"><strong>LOGIN BIGPOT88</strong></a></span></p>
+      <p><span style="color: #000000;"><a href="https://banjirkoin.xyz/daftar/" style="color: #000000;"><strong>DAFTAR BIGPOT88</strong></a></span></p>
+    </nav>
+    <p class="motto">© Copyright 2026 BIGPOT88 X SEO SEOMAY. All Rights Reserved. </p>
+  </main>
+  <div class="flash"></div>
+</body>
+</html>
